@@ -1,0 +1,13 @@
+services:
+  database:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: hotdog_lab3
+      POSTGRES_USER: lab3
+      POSTGRES_PASSWORD: lab3
+    ports:
+      - "127.0.0.1:55433:5432"
+    volumes:
+      - lab3_data:/var/lib/postgresql/data
+volumes:
+  lab3_data:
