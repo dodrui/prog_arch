@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HotdogSales.Api/HotdogSales.Api.csproj" />
+  <Project Path="HotdogSales.Tests/HotdogSales.Tests.csproj" />
+</Solution>
